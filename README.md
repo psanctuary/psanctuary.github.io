@@ -153,3 +153,8 @@ something new grows here. Time will tell.
 
 <p align="center"><sub>Icons: <a href="https://lucide.dev">Lucide</a> (ISC), toned teal. Everything here was gathered from psanctuary.org's own words, so it's sure to have gaps. The
 people who tend this community know it far better than any page can, and this space is theirs to grow.</sub></p>
+
+<p align="center">
+  <img alt="Psanctuary on GitHub as a constellation: thirteen small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psanctuary/.github/main/profile/assets/banner-constellation.svg" width="100%">
+</p>
+<p align="center"><sub>One star for each repository.</sub></p>
