@@ -159,3 +159,5 @@ people who tend this community know it far better than any page can, and this sp
   <img alt="Psanctuary on GitHub as a constellation: thirteen small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psanctuary/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
 <p align="center"><sub>One star for each repository. <a href="https://psanctuary.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
+
+<p align="center"><sub><a href="https://github.com/psanctuary/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
