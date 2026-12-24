@@ -20,11 +20,12 @@
   // The reading room's public lane: the proposals, procedures and decks marked for visitors (2026-10-31).
   var READING = ROOT + "/reading-room-public/";
   // The church's own words about its standing and about giving, quoted on /donate/ (receipts and
-  // taxes): the legal notice on psanctuary.org, and the donation page on its ministries site.
+  // taxes): the legal notice, the membership page and the membership help page on psanctuary.org.
   var LEGAL = SITE + "/legal-notice";
-  var MINISTRIES_DONATE = "https://ministries.psanctuary.org/donate";
+  var MEMBERSHIP_PAGE = SITE + "/membership";
+  var MEMBERSHIP_HELP = SITE + "/manage-membership";
   // Keeps fonts with contextual alternates from turning "(c)" into a copyright sign.
-  var C508 = '<span style="font-variant-ligatures: none; font-feature-settings: \'calt\' 0, \'liga\' 0, \'dlig\' 0">508(c)(1)(a)</span>';
+  var C508 = '<span style="font-variant-ligatures: none; font-feature-settings: \'calt\' 0, \'liga\' 0, \'dlig\' 0">508(c)(1)(A)</span>';
   // Spore violets and bruise blues. They color the guide's cap (one gill per step) and the initials
   // avatars of anyone without a GitHub picture.
   var GILLS = ["#a88bc9", "#74bce0", "#8c70b0", "#5fa8d3", "#c2a9e0", "#9fd3ee", "#6a4c8c", "#3e8db8"];
@@ -285,12 +286,13 @@
       // restated as more. Read again on 2026-12-24. status is the notice's opening sentence as a visitor
       // sees it. The page's own description for search engines still has "508(c)(1)(a)" in that sentence
       // (the words quoted here from 2026-10-22), and the notice says "As a 508 organization" further down.
-      // The donation page on ministries.psanctuary.org still says what is quoted, with its own CPA line.
+      // deductible and receipts quote psanctuary.org's membership page and membership help page, read
+      // 2026-12-24; the older donation page on ministries.psanctuary.org is no longer the one quoted.
       // The kit adds "This isn't tax advice."
       tax: {
         status: 'The church\'s legal notice, at <a href="' + LEGAL + '">psanctuary.org/legal-notice</a>, says: “Psanctuary Church is a lawfully incorporated Faith Based Organization operating.” Read on December 24, 2026.',
-        deductible: 'The church\'s <a href="' + MINISTRIES_DONATE + '">donation page</a> says: “All donations to Psanctuary (as a ' + C508 + ') are tax deductible.” It adds: “Please consult and confirm with your CPA regarding all tax related benefits for you personally.”',
-        receipts: 'Ask the church for one: email <a href="mailto:info@psanctuary.org" data-arr-direct>info@psanctuary.org</a> and say what you gave and when.',
+        deductible: 'The church\'s <a href="' + MEMBERSHIP_PAGE + '">membership page</a>, under “Is my membership tax deductible?”, says: “Psanctuary is a ' + C508 + ' nonprofit church, so contributions are tax deductible to the extent allowed by law. Please check with your accountant.” Read on December 24, 2026.',
+        receipts: 'The church\'s <a href="' + MEMBERSHIP_HELP + '">membership help page</a>, under “I need a receipt for my taxes.”, says: “Email us with the year you need and we\'ll send a summary of your gifts and membership payments.” Read on December 24, 2026. Write to <a href="mailto:info@psanctuary.org" data-arr-direct>info@psanctuary.org</a>.',
       },
     },
 
@@ -510,8 +512,8 @@
         "People and groups who have given time, skills or gifts to Psanctuary's GitHub home, and said yes to being thanked by name here.": "Personas y grupos que han dado tiempo, habilidades o regalos a la casa de Psanctuary en GitHub, y que aceptaron ser agradecidos por nombre aquí.",
         "Giving from a crypto wallet is planned for this page: one button for browser wallets, phone wallets and email sign-in. It isn't open yet.": "Dar desde una billetera cripto está planeado para esta página: un solo botón para billeteras del navegador, billeteras del teléfono e inicio de sesión con correo. Todavía no está abierto.",
         "The church's legal notice, at <a href=\"https://www.psanctuary.org/legal-notice\">psanctuary.org/legal-notice</a>, says: “Psanctuary Church is a lawfully incorporated Faith Based Organization operating.” Read on December 24, 2026.": "El aviso legal de la iglesia, en <a href=\"https://www.psanctuary.org/legal-notice\">psanctuary.org/legal-notice</a>, dice (en inglés): “Psanctuary Church is a lawfully incorporated Faith Based Organization operating.” Leído el 24 de diciembre de 2026.",
-        "The church's <a href=\"https://ministries.psanctuary.org/donate\">donation page</a> says: “All donations to Psanctuary (as a <span style=\"font-variant-ligatures: none; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0\">508(c)(1)(a)</span>) are tax deductible.” It adds: “Please consult and confirm with your CPA regarding all tax related benefits for you personally.”": "La <a href=\"https://ministries.psanctuary.org/donate\">página de donaciones</a> de la iglesia dice (en inglés): “All donations to Psanctuary (as a <span style=\"font-variant-ligatures: none; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0\">508(c)(1)(a)</span>) are tax deductible.” Y agrega: “Please consult and confirm with your CPA regarding all tax related benefits for you personally.”",
-        "Ask the church for one: email <a href=\"mailto:info@psanctuary.org\" data-arr-direct>info@psanctuary.org</a> and say what you gave and when.": "Pídele uno a la iglesia: escribe a <a href=\"mailto:info@psanctuary.org\" data-arr-direct>info@psanctuary.org</a> y cuenta qué diste y cuándo.",
+        "The church's <a href=\"https://www.psanctuary.org/membership\">membership page</a>, under “Is my membership tax deductible?”, says: “Psanctuary is a <span style=\"font-variant-ligatures: none; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0\">508(c)(1)(A)</span> nonprofit church, so contributions are tax deductible to the extent allowed by law. Please check with your accountant.” Read on December 24, 2026.": "La <a href=\"https://www.psanctuary.org/membership\">página de membresía</a> de la iglesia, bajo “Is my membership tax deductible?”, dice (en inglés): “Psanctuary is a <span style=\"font-variant-ligatures: none; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0\">508(c)(1)(A)</span> nonprofit church, so contributions are tax deductible to the extent allowed by law. Please check with your accountant.” Leído el 24 de diciembre de 2026.",
+        "The church's <a href=\"https://www.psanctuary.org/manage-membership\">membership help page</a>, under “I need a receipt for my taxes.”, says: “Email us with the year you need and we'll send a summary of your gifts and membership payments.” Read on December 24, 2026. Write to <a href=\"mailto:info@psanctuary.org\" data-arr-direct>info@psanctuary.org</a>.": "La <a href=\"https://www.psanctuary.org/manage-membership\">página de ayuda para miembros</a> de la iglesia, bajo “I need a receipt for my taxes.”, dice (en inglés): “Email us with the year you need and we'll send a summary of your gifts and membership payments.” Leído el 24 de diciembre de 2026. Escribe a <a href=\"mailto:info@psanctuary.org\" data-arr-direct>info@psanctuary.org</a>.",
         "Three small steps: read the pledge, connect a wallet, sign. No gas and no money, and for now nothing is recorded. A pledge isn't membership; <a href=\"https://www.psanctuary.org/membership\">joining the church</a> is its own step.": "Tres pasos pequeños: lee el compromiso, conecta una billetera, firma. Sin gas y sin dinero, y por ahora no se registra nada. El texto que se firma queda en inglés. Un compromiso no es una membresía; <a href=\"https://www.psanctuary.org/membership\">unirte a la iglesia</a> es un paso aparte.",
         "A pledge isn't a gift and asks nothing more of you. To give as well, see <a href=\"https://psanctuary.github.io/donate/\">the ways to give</a>.": "Un compromiso no es un regalo y no te pide nada más. Para dar también, mira <a href=\"https://psanctuary.github.io/donate/\">las formas de dar</a>.",
         "Psanctuary's AstroLog has two halves.": "El AstroLog de Psanctuary tiene dos mitades.",
