@@ -261,6 +261,14 @@
           note: "The church's own giving page. In psanctuary.org's words: “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”",
         },
       ],
+      // The window every "Donate" link at the foot of a page opens (give-window/give-window.js). It shows
+      // the ways in `give` above and the note below; these are only its own few words.
+      window: {
+        eyebrow: "Donate",
+        title: "Ways to give",
+        more: "Receipts and taxes, thanks by name, and a preview of giving with crypto are on the giving page.",
+        page: "Open the giving page",
+      },
       disclaimer: {
         title: "Please note",
         text: "Gifts are made on psanctuary.org, through the church's own checkout. This GitHub page doesn't take payments and never sees payment details. Questions about giving go to <a href=\"mailto:info@psanctuary.org\">info@psanctuary.org</a>.",
@@ -490,6 +498,9 @@
         "No dates, and nothing to sign up for yet. This is a direction, not a promise. When there's something to try, it'll appear here first.": "Sin fechas, y todavía nada en qué inscribirse. Es una dirección, no una promesa. Cuando haya algo para probar, aparecerá aquí primero.",
         "Why there's no Discord: Psanctuary once had one, and Eric O closed it on purpose, so the community gathers in one place, on Mighty Networks. A Discord may only ever come back as a help-desk back end most people would never see, unless a DAO or something new grows here. Time will tell.": "Por qué no hay Discord: Psanctuary tuvo uno, y Eric O lo cerró a propósito, para que la comunidad se reúna en un solo lugar, en Mighty Networks. Un Discord solo podría volver como el motor de una mesa de ayuda que la mayoría nunca vería, a menos que aquí crezca una DAO o algo nuevo. El tiempo dirá.",
         "Sunday service is open to everyone, online. <a href=\"https://www.psanctuary.org/community-tools\">psanctuary.org/community-tools</a> explains the member network.": "El servicio del domingo está abierto a todos, en línea. <a href=\"https://www.psanctuary.org/community-tools\">psanctuary.org/community-tools</a> explica la red de miembros.",
+        "Ways to give": "Formas de dar",
+        "Receipts and taxes, thanks by name, and a preview of giving with crypto are on the giving page.": "Los recibos e impuestos, los agradecimientos por nombre y una vista previa de cómo dar con cripto están en la página de donaciones.",
+        "Open the giving page": "Abrir la página de donaciones",
         "Give through psanctuary.org": "Da a través de psanctuary.org",
         "Give on psanctuary.org": "Dar en psanctuary.org",
         "The church's own giving page. In psanctuary.org's words: “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”": "La propia página de donaciones de la iglesia. En palabras de psanctuary.org (en inglés): “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”",
