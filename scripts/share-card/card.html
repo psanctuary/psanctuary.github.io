@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- The picture a link to this site shows (social-card.jpg). scripts/make-share-card.py fills in the {{…}} and draws it.
+     Colours: arrival/org.css, the spore (dark) scheme, and the front page's own sheen (--iris) on the name. Everything stays at least 60 px from every edge,
+     and the mark keeps an eighth of its width clear on every side (brand-assets, BRAND-GUIDELINES.md). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Share card</title>
+<style>
+@font-face { font-family: "Young Serif"; src: url("{{fonts}}/YoungSerif-400.ttf"); }
+@font-face { font-family: "Figtree"; font-weight: 500; src: url("{{fonts}}/Figtree-500.ttf"); }
+@font-face { font-family: "Figtree"; font-weight: 700; src: url("{{fonts}}/Figtree-700.ttf"); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1200px; height: 630px; overflow: hidden; background: #16111a; }
+body { -webkit-font-smoothing: antialiased; }
+.card { position: relative; width: 1200px; height: 630px;
+  background: radial-gradient(circle 460px at 944px 315px, #2a2131, #16111a); }
+.words { position: absolute; left: 76px; top: 0; width: 620px; height: 630px;
+  display: flex; flex-direction: column; justify-content: center; }
+h1 { font: 400 108px/1.2 "Young Serif"; color: transparent; width: max-content; max-width: 100%;
+  background: linear-gradient(100deg, #a88bc9 0%, #74bce0 38%, #9fe0c0 58%, #f0a6d0 80%, #a88bc9 100%);
+  -webkit-background-clip: text; background-clip: text; }
+.line { margin-top: 30px; font: 500 37px/1.27 "Figtree"; color: #efe7dc; text-wrap: balance; }
+.address { margin-top: 28px; font: 700 32px/1.2 "Figtree"; color: #74bce0; }
+.mark { position: absolute; left: 764px; top: 135px; width: 360px; height: 360px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="words">
+    <h1>{{name}}</h1>
+    <p class="line">{{line}}</p>
+    <p class="address">{{address}}</p>
+  </div>
+  <img class="mark" src="{{mark}}" alt="">
+</div>
+</body>
+</html>
