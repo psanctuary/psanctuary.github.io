@@ -261,6 +261,14 @@
           note: "The church's own giving page. In psanctuary.org's words: “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”",
         },
       ],
+      // The window every "Donate" link at the foot of a page opens (give-window/give-window.js). It shows
+      // the ways in `give` above and the note below; these are only its own few words.
+      window: {
+        eyebrow: "Donate",
+        title: "Ways to give",
+        more: "Receipts and taxes, thanks by name, and a preview of giving with crypto are on the giving page.",
+        page: "Open the giving page",
+      },
       disclaimer: {
         title: "Please note",
         text: "Gifts are made on psanctuary.org, through the church's own checkout. This GitHub page doesn't take payments and never sees payment details. Questions about giving go to <a href=\"mailto:info@psanctuary.org\">info@psanctuary.org</a>.",
@@ -274,12 +282,13 @@
         text: "Giving from a crypto wallet is planned for this page: one button for browser wallets, phone wallets and email sign-in. It isn't open yet.",
       },
       // kit 1.4: "Receipts and taxes", in the church's own words only, quoted and linked, never
-      // restated as more (checked 2026-10-22, also in the private crawl archive): the legal notice's
-      // own summary ("Psanctuary Church is a lawfully incorporated 508(c)(1)(a) Faith Based
-      // Organization operating."; its body says "As a 508 organization") and the donation page on
-      // ministries.psanctuary.org, with its own CPA line. The kit adds "This isn't tax advice."
+      // restated as more. Read again on 2026-12-24. status is the notice's opening sentence as a visitor
+      // sees it. The page's own description for search engines still has "508(c)(1)(a)" in that sentence
+      // (the words quoted here from 2026-10-22), and the notice says "As a 508 organization" further down.
+      // The donation page on ministries.psanctuary.org still says what is quoted, with its own CPA line.
+      // The kit adds "This isn't tax advice."
       tax: {
-        status: 'The church\'s own <a href="' + LEGAL + '">legal notice</a> describes Psanctuary Church as “a lawfully incorporated ' + C508 + ' Faith Based Organization”.',
+        status: 'The church\'s legal notice, at <a href="' + LEGAL + '">psanctuary.org/legal-notice</a>, says: “Psanctuary Church is a lawfully incorporated Faith Based Organization operating.” Read on December 24, 2026.',
         deductible: 'The church\'s <a href="' + MINISTRIES_DONATE + '">donation page</a> says: “All donations to Psanctuary (as a ' + C508 + ') are tax deductible.” It adds: “Please consult and confirm with your CPA regarding all tax related benefits for you personally.”',
         receipts: 'Ask the church for one: email <a href="mailto:info@psanctuary.org" data-arr-direct>info@psanctuary.org</a> and say what you gave and when.',
       },
@@ -489,6 +498,9 @@
         "No dates, and nothing to sign up for yet. This is a direction, not a promise. When there's something to try, it'll appear here first.": "Sin fechas, y todavía nada en qué inscribirse. Es una dirección, no una promesa. Cuando haya algo para probar, aparecerá aquí primero.",
         "Why there's no Discord: Psanctuary once had one, and Eric O closed it on purpose, so the community gathers in one place, on Mighty Networks. A Discord may only ever come back as a help-desk back end most people would never see, unless a DAO or something new grows here. Time will tell.": "Por qué no hay Discord: Psanctuary tuvo uno, y Eric O lo cerró a propósito, para que la comunidad se reúna en un solo lugar, en Mighty Networks. Un Discord solo podría volver como el motor de una mesa de ayuda que la mayoría nunca vería, a menos que aquí crezca una DAO o algo nuevo. El tiempo dirá.",
         "Sunday service is open to everyone, online. <a href=\"https://www.psanctuary.org/community-tools\">psanctuary.org/community-tools</a> explains the member network.": "El servicio del domingo está abierto a todos, en línea. <a href=\"https://www.psanctuary.org/community-tools\">psanctuary.org/community-tools</a> explica la red de miembros.",
+        "Ways to give": "Formas de dar",
+        "Receipts and taxes, thanks by name, and a preview of giving with crypto are on the giving page.": "Los recibos e impuestos, los agradecimientos por nombre y una vista previa de cómo dar con cripto están en la página de donaciones.",
+        "Open the giving page": "Abrir la página de donaciones",
         "Give through psanctuary.org": "Da a través de psanctuary.org",
         "Give on psanctuary.org": "Dar en psanctuary.org",
         "The church's own giving page. In psanctuary.org's words: “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”": "La propia página de donaciones de la iglesia. En palabras de psanctuary.org (en inglés): “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”",
@@ -497,7 +509,7 @@
         "Contribution ledger": "Registro de contribuciones",
         "People and groups who have given time, skills or gifts to Psanctuary's GitHub home, and said yes to being thanked by name here.": "Personas y grupos que han dado tiempo, habilidades o regalos a la casa de Psanctuary en GitHub, y que aceptaron ser agradecidos por nombre aquí.",
         "Giving from a crypto wallet is planned for this page: one button for browser wallets, phone wallets and email sign-in. It isn't open yet.": "Dar desde una billetera cripto está planeado para esta página: un solo botón para billeteras del navegador, billeteras del teléfono e inicio de sesión con correo. Todavía no está abierto.",
-        "The church's own <a href=\"https://www.psanctuary.org/legal-notice\">legal notice</a> describes Psanctuary Church as “a lawfully incorporated <span style=\"font-variant-ligatures: none; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0\">508(c)(1)(a)</span> Faith Based Organization”.": "El propio <a href=\"https://www.psanctuary.org/legal-notice\">aviso legal</a> de la iglesia describe a Psanctuary Church (en inglés) como “a lawfully incorporated <span style=\"font-variant-ligatures: none; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0\">508(c)(1)(a)</span> Faith Based Organization”.",
+        "The church's legal notice, at <a href=\"https://www.psanctuary.org/legal-notice\">psanctuary.org/legal-notice</a>, says: “Psanctuary Church is a lawfully incorporated Faith Based Organization operating.” Read on December 24, 2026.": "El aviso legal de la iglesia, en <a href=\"https://www.psanctuary.org/legal-notice\">psanctuary.org/legal-notice</a>, dice (en inglés): “Psanctuary Church is a lawfully incorporated Faith Based Organization operating.” Leído el 24 de diciembre de 2026.",
         "The church's <a href=\"https://ministries.psanctuary.org/donate\">donation page</a> says: “All donations to Psanctuary (as a <span style=\"font-variant-ligatures: none; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0\">508(c)(1)(a)</span>) are tax deductible.” It adds: “Please consult and confirm with your CPA regarding all tax related benefits for you personally.”": "La <a href=\"https://ministries.psanctuary.org/donate\">página de donaciones</a> de la iglesia dice (en inglés): “All donations to Psanctuary (as a <span style=\"font-variant-ligatures: none; font-feature-settings: 'calt' 0, 'liga' 0, 'dlig' 0\">508(c)(1)(a)</span>) are tax deductible.” Y agrega: “Please consult and confirm with your CPA regarding all tax related benefits for you personally.”",
         "Ask the church for one: email <a href=\"mailto:info@psanctuary.org\" data-arr-direct>info@psanctuary.org</a> and say what you gave and when.": "Pídele uno a la iglesia: escribe a <a href=\"mailto:info@psanctuary.org\" data-arr-direct>info@psanctuary.org</a> y cuenta qué diste y cuándo.",
         "Three small steps: read the pledge, connect a wallet, sign. No gas and no money, and for now nothing is recorded. A pledge isn't membership; <a href=\"https://www.psanctuary.org/membership\">joining the church</a> is its own step.": "Tres pasos pequeños: lee el compromiso, conecta una billetera, firma. Sin gas y sin dinero, y por ahora no se registra nada. El texto que se firma queda en inglés. Un compromiso no es una membresía; <a href=\"https://www.psanctuary.org/membership\">unirte a la iglesia</a> es un paso aparte.",
