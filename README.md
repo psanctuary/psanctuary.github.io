@@ -14,6 +14,7 @@
   <a href="https://www.psanctuary.org"><img alt="Website: psanctuary.org" src="https://img.shields.io/badge/website-psanctuary.org-74BCE0?style=flat-square"></a>
   <a href="https://psanctuary.github.io/"><img alt="Entry portal" src="https://img.shields.io/badge/entry-portal-A88BC9?style=flat-square"></a>
   <a href="https://psanctuary.github.io/changelog-astro-public/"><img alt="Psanctuary AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-9FE0C0?style=flat-square"></a>
+  <a href="https://psanctuary.github.io/reading-room-public/"><img alt="Reading room, for visitors" src="https://img.shields.io/badge/reading_room-for_visitors-0f766e?style=flat-square"></a>
   <a href="https://psanctuary.github.io/changelog-astro-public/ledger"><img alt="Ledger: every public change" src="https://img.shields.io/badge/ledger-every_public_change-F0A6D0?style=flat-square"></a>
   <a href="https://psanctuary.github.io/map/"><img alt="Map of everything" src="https://img.shields.io/badge/map-where_everything_is-C9F76F?style=flat-square"></a>
   <a href="https://psanctuary-member-community.mn.co/"><img alt="Community on Mighty Networks" src="https://img.shields.io/badge/community-Mighty_Networks-6A4C8C?style=flat-square"></a>
